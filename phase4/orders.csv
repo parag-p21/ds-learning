@@ -1,0 +1,9 @@
+order_id,customer,city,category,price,quantity,status
+101,Riya,Indore,Electronics,55000,1,delivered
+102,Aman,Delhi,Books,450,2,delivered
+103,Parag,Balaghat,Books,320,1,cancelled
+104,Neha,Mumbai,Fashion,1800,3,delivered
+105,Dev,Indore,Electronics,15000,1,pending
+106,Riya,Indore,Fashion,2200,2,delivered
+107,Sana,Pune,Books,600,4,delivered
+108,Aman,Delhi,Electronics,25000,1,cancelled
